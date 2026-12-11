@@ -103,6 +103,10 @@ Status messages go to stderr; capture them with `open --stderr <file>`.
 | `Info.plist` | Bundle metadata and the camera usage string |
 | `build.sh` | Compiles, builds the icon, assembles and signs the `.app` |
 
+## License
+
+Copyright 2026 Akeem Jenkins. Licensed under the [Apache License, Version 2.0](LICENSE).
+
 ---
 
 Not affiliated with Blackmagic Design. ATEM is a trademark of Blackmagic Design Pty. Ltd.
